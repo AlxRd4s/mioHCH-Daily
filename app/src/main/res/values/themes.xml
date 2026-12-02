@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.HCHDaily" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
